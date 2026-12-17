@@ -1,0 +1,1 @@
+After completing about 14 exercises on Exercism, Python journey, I now start Python for Data Science for beginners on freecodecamp.org 
